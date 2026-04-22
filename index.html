@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Music Player</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card shadow-lg rounded">
+            <img id="music-image" class="card-img-top">
+            <audio id="audio"></audio>
+            <div id="music-details" class="text-center border-bottom my-3">
+                <p class="title"></p>
+                <p class="album"></p>
+                <p class="singer"></p>
+            </div>
+            <div id="progress">
+                <input type="range" id="progress-bar" step="0.1" value="0">
+                <div class="times">
+                    <span id="current-time">00:00</span>
+                    <span id="duration">00:00</span>
+                </div>
+            </div>
+
+            <div id="controls">
+                <div class="play-buttons">
+                    <i id="prev" class="fa-solid fa-backward-step"></i>
+                    <i id="play" class="fa-solid fa-play"></i>
+                    <i id="next" class="fa-solid fa-forward-step"></i>
+                </div>
+
+                <div class="volume">
+                    <i id="volume-icon" class="fa-solid fa-volume-high"></i>
+                    <input type="range" id="volume-bar" max="100" value="100">
+                </div>
+            </div>
+        </div>
+        <div id="btn-show-list" class="vertical-list-btn">
+            <i class="fa-solid fa-list-ul"></i>
+            <span>LİSTE</span>
+        </div>
+        <div id="music-list-container" class="hidden">
+            <div class="list-header">
+                <h5>Şarkı Listesi</h5>
+                <i id="close-list" class="fa-solid fa-xmark"></i>
+            </div>
+            <ul class="list-group" id="song-list">
+            </ul>
+        </div>
+    </div>
+
+
+
+    <script src="js/music.js"></script>
+    <script src="js/musicplayer.js"></script>
+    <script src="js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
