@@ -1,25 +1,35 @@
 # 🎵 Music Player
 
-A modern and responsive music player built with HTML, CSS and JavaScript.
+A modern and responsive music player built with HTML, CSS, and JavaScript. The application allows users to play songs, navigate through a playlist, control volume, and track playback progress through an intuitive interface.
 
-## Features
-- Play / Pause
-- Next / Previous
-- Progress bar
+## 🚀 Features
+
+- Play / Pause music
+- Next / Previous track
+- Progress bar with seek functionality
 - Volume control
-- Song list
-- Active song highlight
-- Responsive design
+- Dynamic song list
+- Active song highlighting
+- Responsive user interface
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
 
-## How to Run
-1. Download the project
-2. Open index.html
-3. Enjoy the music player
+## 📸 Screenshot
 
-## Author
-Rana Ilhan
+![Music Player](img/music-player.png)
+
+## ▶️ How to Run
+
+1. Clone or download the repository.
+2. Open `index.html` in your browser.
+3. Enjoy the music player.
+
+## 👩‍💻 Author
+
+**Rana İlhan**
+
+GitHub: `@ranailhan`
